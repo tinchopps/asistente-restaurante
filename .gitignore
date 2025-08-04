@@ -1,0 +1,18 @@
+# Archivos y carpetas a ignorar por git
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+*.DS_Store
+.env
+*.wav
+*.mp3
+respuesta.wav
+resumen.mp3
+tmp/
+# VSCode
+.vscode/
+# Modelos descargados
+whisper-*

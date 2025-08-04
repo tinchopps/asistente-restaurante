@@ -1,0 +1,5 @@
+openai-whisper
+coqui-tts
+gtts
+sounddevice
+numpy
